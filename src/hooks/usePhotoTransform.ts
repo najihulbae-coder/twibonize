@@ -1,7 +1,7 @@
 import { useState, useCallback } from 'react';
 import { PhotoTransform } from '../types/template';
 
-export const MIN_SCALE = 0.3;
+export const MIN_SCALE = 1.0;
 export const MAX_SCALE = 4.0;
 export const DEFAULT_SCALE = 1.0;
 

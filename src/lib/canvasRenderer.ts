@@ -49,7 +49,8 @@ export function renderTwibbonLayers({
   // ==========================================
   // LAYER 1: Background dasar (jika diperlukan)
   // ==========================================
-  // Default transparan
+  ctx.fillStyle = '#ffffff';
+  ctx.fillRect(0, 0, outputWidth, outputHeight);
 
   // ==========================================
   // LAYER 2: Foto Pengguna
