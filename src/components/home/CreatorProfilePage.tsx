@@ -35,8 +35,8 @@ export const CreatorProfilePage: React.FC<CreatorProfilePageProps> = ({
     try {
       if (navigator.share) {
         await navigator.share({
-          title: 'Fauzan Yahya — Twibbonize Creator Profile',
-          text: 'Lihat twibbon resmi LKMM-D 2026 buatan Fauzan Yahya (@zannfeast) di Twibbonize!',
+          title: 'Markaz Arabiyah — Twibbon Hari Bahasa Arab',
+          text: 'Siap Mengikuti Peringatan Hari Bahasa Arab Internasional! Pasang foto kamu di twibbon resmi Markaz Arabiyah di sini:',
           url: window.location.href,
         });
       } else {
@@ -85,13 +85,13 @@ export const CreatorProfilePage: React.FC<CreatorProfilePageProps> = ({
                     className="text-xl sm:text-2xl font-bold tracking-tight text-white leading-tight"
                     style={{ color: '#ffffff', opacity: 1 }}
                   >
-                    Fauzan Yahya
+                    Markaz Arabiyah
                   </h1>
                   <span
                     className="text-xs sm:text-sm text-gray-400 font-normal mt-0.5"
                     style={{ color: '#9ca3af', opacity: 1 }}
                   >
-                    @zannfeast
+                    @ofc_markazarabiyah
                   </span>
                 </div>
 
@@ -286,7 +286,7 @@ export const CreatorProfilePage: React.FC<CreatorProfilePageProps> = ({
                     {/* Card Footer: Creator info & Supporter Count */}
                     <div className="flex items-center justify-between pt-2.5 border-t border-white/[0.06] text-[11px] text-gray-400">
                       <span className="font-medium text-gray-300">
-                        Oleh Fauzan Yahya
+                        Oleh Markaz Arabiyah
                       </span>
                       <span className="font-mono text-gray-400">
                         {totalSupporters} Supporters
