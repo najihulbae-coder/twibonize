@@ -18,7 +18,8 @@ export const TEMPLATES: TwibbonTemplate[] = [
     defaultCaption: 'Siap Mengikuti Peringatan Hari Bahasa Arab Internasional',
     allowCaption: false,
     photoArea: {
-      shape: 'rect',
+      shape: 'rounded',
+      borderRadius: 48,
       xPercent: 23.375,
       yPercent: 23.375,
       widthPercent: 53.25,
