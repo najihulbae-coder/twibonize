@@ -8,7 +8,8 @@ import { CreatorProfilePage } from './components/home/CreatorProfilePage';
 import { fetchParticipants, Participant } from './lib/supabase';
 
 export function App() {
-  const activeTemplate = TEMPLATES[0];
+  const [templateIndex, setTemplateIndex] = useState(0);
+  const activeTemplate = TEMPLATES[templateIndex] ?? TEMPLATES[0];
 
   const [currentView, setCurrentView] = useState<'home' | 'editor'>(() => {
     if (typeof window !== 'undefined' && window.location.hash === '#editor') {
@@ -92,6 +93,13 @@ export function App() {
 
       {/* Main Content: Dedicated Twibbon Studio */}
       <main className="flex-grow flex flex-col items-center">
+        <div style={{display:'flex',gap:8,padding:'16px 16px 0',flexWrap:'wrap',justifyContent:'center'}}>
+          {TEMPLATES.map((t,i)=>(
+            <button key={t.id} onClick={()=>setTemplateIndex(i)} style={{padding:'10px 18px',borderRadius:999,border:'1px solid #333',background:i===templateIndex?'#2563eb':'#222427',color:'#fff',fontWeight:600,cursor:'pointer'}}>
+              {i===0?'Profil':'Story/SW'}
+            </button>
+          ))}
+        </div>
         <PhotoEditor
           key={activeTemplate.id}
           template={activeTemplate}
